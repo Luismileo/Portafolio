@@ -1,0 +1,104 @@
+{
+  "navbar": {
+    "logoPrefix": "My",
+    "logoSuffix": "Portfolio",
+    "about": "About me",
+    "whoAmI": "Who am I",
+    "achievements": "My achievements",
+    "skills": "Skills",
+    "extras": "Extras",
+    "futureProjects": "Future projects",
+    "projects": "Projects",
+    "contact": "Contact me",
+    "logout": "Logout"
+  },
+  "footer": {
+    "name": "Luis Miguel Gutierrez",
+    "location": "Maracaibo, Venezuela",
+    "email": "lmgr0703@gmail.com",
+    "copyright": "© 2026 Luis Miguel Gutierrez.",
+    "lastUpdate": "Last update · 2026",
+    "connect": "CONNECT",
+    "availability": "AVAILABILITY",
+    "availabilityText1": "Open to professional internships and freelance collaborations.",
+    "availabilityText2": "Let's build something expressive, fast, and useful."
+  },
+  "aboutSection": {
+    "tabs": {
+      "whoAmI": "Who am I",
+      "skills": "Skills",
+      "extras": "Extras",
+      "project": "Future project"
+    },
+    "whoAmI": {
+      "intro": "I am Luis Miguel Gutierrez, a Computer Engineering student at Universidad Rafael Urdaneta, passionate about creating comprehensive technological solutions. I have proven practical experience as a Fullstack developer, highlighting my participation in BigWise, where I collaborated on optimizing the backend architecture by implementing attributes in DTO objects and restructuring routes. In the frontend environment, I successfully executed the technical design and data migration of the PrimeShoes e-commerce (transitioning from Shopify to StellarWebstore) and carried out rigorous QA testing processes for the Slive POS system. My approach combines a solid academic foundation with the ability to solve real problems through efficient and scalable code."
+    },
+    "skills": {
+      "toolsTitle": "Languages and Tools:",
+      "languagesTitle": "Languages",
+      "lang1": "🇪🇸 Spanish: Native",
+      "lang2": "🇺🇸 English: B2 (Writing, Reading, Listening)",
+      "aiTitle": "Artificial Intelligence",
+      "aiList": "Gemini, GitHub Copilot"
+    },
+    "extras": {
+      "coursesTitle": "Courses",
+      "courses": [
+        "CS50: Harvard | January 2026 - present",
+        "Web Development: FreeCodeCamp | January 2026 - present",
+        "Python: Codedex and Codecademy | July – August 2025",
+        "Java: Codedex | July – August 2025"
+      ],
+      "otherTitle": "Other Activities",
+      "other": [
+        "Volunteering teaching cybersecurity courses to groups of young people aged 10-18.",
+        "Basic training in voice intonation, word modulation, and body gestures."
+      ]
+    },
+    "project": {
+      "title": "Behavioral Analysis with AI",
+      "description": "As a degree project, I am conceptualizing a consumer behavior analysis system based on Computer Vision. The goal is to leverage the security camera infrastructure of commercial spaces to extract key metrics about customer interaction with ads and showcases. The software will analyze in real-time—preserving privacy—dwell time, visual fixation points, and demographic estimates, cross-referencing this data with temporal variables. This Business Intelligence solution will allow businesses to optimize their physical marketing strategies, evaluate the ROI of their campaigns, and improve customer acquisition through data-driven decisions."
+    }
+  },
+  "projectsSection": {
+    "title": "Selected Projects",
+    "totalRepos": "Total public repositories:",
+    "viewDetails": "View details on GitHub →",
+    "loading": "Fetching data...",
+    "noImage": "Image pending",
+    "items": {
+      "pong": {
+        "title": "OOP Pong",
+        "description": "Recreation of the classic arcade game Pong applying Object-Oriented Programming fundamentals."
+      },
+      "uds": {
+        "title": "Project UDS",
+        "description": "Development of a client and server to test the UDS (Unix Domain Socket) protocol. Communicates internally on the machine."
+      },
+      "contactos": {
+        "title": "Contact Manager",
+        "description": "Management of people's contacts using 4 different search mechanics."
+      },
+      "relojes": {
+        "title": "Time Visualizer",
+        "description": "Time visualization or representation using 10 different components."
+      }
+    }
+  },
+  "contactSection": {
+    "title": "Let's work together",
+    "subtitle": "If you are interested in what I do, write me an email and let's team up for the project you have in mind.",
+    "emailLabel": "Email",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "reason": "Reason for contact",
+      "reasonPlaceholder": "Project, question, feedback...",
+      "message": "Message",
+      "messagePlaceholder": "Tell me a little about what you need...",
+      "submit": "Send message"
+    }
+  }
+}

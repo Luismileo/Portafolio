@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Aquí definimos tus colores personalizados para el portafolio */
+@theme {
+  --color-darkBg: #121212;
+  --color-darkCard: #1E1E1E;
+  --color-brandBlue: #00D4FF;
+  --color-brandBlueHover: #00B4D8;
+}
+
+/* Estilos globales para el fondo y texto por defecto */
+body {
+  background-color: var(--color-darkBg);
+  color: white;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}

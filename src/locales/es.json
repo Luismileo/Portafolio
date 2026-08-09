@@ -1,0 +1,104 @@
+{
+  "navbar": {
+    "logoPrefix": "Mi",
+    "logoSuffix": "Portafolio",
+    "about": "Sobre mí",
+    "whoAmI": "Quién soy yo",
+    "achievements": "Mis logros",
+    "skills": "Habilidades",
+    "extras": "Cosas extra",
+    "futureProjects": "Proyectos en mente",
+    "projects": "Proyectos",
+    "contact": "Contáctame",
+    "logout": "Cerrar Sesión"
+  },
+  "footer": {
+    "name": "Luis Miguel Gutierrez",
+    "location": "Maracaibo, Venezuela",
+    "email": "lmgr0703@gmail.com",
+    "copyright": "© 2026 Luis Miguel Gutierrez.",
+    "lastUpdate": "Última actualización · 2026",
+    "connect": "CONECTAR",
+    "availability": "DISPONIBILIDAD",
+    "availabilityText1": "Abierto a prácticas profesionales y colaboraciones freelance.",
+    "availabilityText2": "Construyamos algo expresivo, rápido y útil."
+  },
+  "aboutSection": {
+    "tabs": {
+      "whoAmI": "Quién soy yo",
+      "skills": "Habilidades",
+      "extras": "Cosas extra",
+      "project": "Proyecto en mente"
+    },
+    "whoAmI": {
+      "intro": "Soy Luis Miguel Gutierrez, estudiante de Ingeniería en Computación en la Universidad Rafael Urdaneta, apasionado por la creación de soluciones tecnológicas integrales. Cuento con experiencia práctica comprobable como desarrollador Fullstack, destacando mi participación en BigWise, donde colaboré en la optimización de la arquitectura backend mediante la implementación de atributos en objetos DTO y la reestructuración de rutas. En el entorno frontend, ejecuté con éxito la migración técnica de diseño y datos del e-commerce PrimeShoes (transicionando de Shopify a StellarWebstore) y llevé a cabo rigurosos procesos de QA testing para el sistema Slive POS. Mi enfoque combina una sólida base académica con la capacidad de resolver problemas reales mediante código eficiente y escalable."
+    },
+    "skills": {
+      "toolsTitle": "Lenguajes y Herramientas:",
+      "languagesTitle": "Idiomas",
+      "lang1": "🇪🇸 Español: Nativo",
+      "lang2": "🇺🇸 Inglés: B2 (Escritura, Lectura, Audio)",
+      "aiTitle": "Inteligencias Artificiales",
+      "aiList": "Gemini, GitHub Copilot"
+    },
+    "extras": {
+      "coursesTitle": "Cursos",
+      "courses": [
+        "CS50: Harvard | Enero 2026 - actualidad",
+        "Desarrollo Web: FreeCodeCamp | Enero 2026 - actualidad",
+        "Python: Codedex y Codeademy | Julio – Agosto 2025",
+        "Java: Codedex | Julio – Agosto 2025"
+      ],
+      "otherTitle": "Otras Actividades",
+      "other": [
+        "Voluntariado impartiendo cursos de ciberseguridad a grupos de jóvenes de 10-18 años.",
+        "Formación básica de entonación de voz, modulación de palabras y gestos corporales."
+      ]
+    },
+    "project": {
+      "title": "Análisis de Comportamiento con IA",
+      "description": "Como proyecto de grado, me encuentro conceptualizando un sistema de análisis de comportamiento del consumidor basado en Visión Artificial (Computer Vision). El objetivo es aprovechar la infraestructura de cámaras de seguridad de los espacios comerciales para extraer métricas clave sobre la interacción de los clientes con anuncios y vitrinas. El software analizará en tiempo real —preservando la privacidad— el tiempo de permanencia (dwell time), puntos de fijación visual, y estimaciones demográficas, cruzando estos datos con variables temporales. Esta solución de Business Intelligence permitirá a los negocios optimizar sus estrategias de marketing físico, evaluar el ROI de sus campañas y mejorar la captación de clientes mediante decisiones basadas en datos."
+    }
+  },
+  "projectsSection": {
+    "title": "Proyectos Seleccionados",
+    "totalRepos": "Repositorios públicos totales:",
+    "viewDetails": "Ver detalles en GitHub →",
+    "loading": "Obteniendo datos...",
+    "noImage": "Imagen pendiente",
+    "items": {
+      "pong": {
+        "title": "Pong POO",
+        "description": "Recreación del clásico juego arcade Pong aplicando los fundamentos de la Programación Orientada a Objetos."
+      },
+      "uds": {
+        "title": "Project UDS",
+        "description": "Desarrollo de un cliente y servidor para la prueba del protocolo uds (Unix Domain Socket). Se comunica internamente en la máquina."
+      },
+      "contactos": {
+        "title": "Gestor de Contactos",
+        "description": "Gestión de contactos de personas con 4 mecánicas distintas de buscadores."
+      },
+      "relojes": {
+        "title": "Visualizador de Tiempo",
+        "description": "Visualización del tiempo o representación del tiempo con 10 componentes diferentes."
+      }
+    }
+  },
+  "contactSection": {
+    "title": "Trabajemos juntos",
+    "subtitle": "Si te interesa lo que hago, escríbeme un correo y hagamos un equipo para el proyecto que tengas en mente.",
+    "emailLabel": "Email",
+    "form": {
+      "name": "Nombre",
+      "namePlaceholder": "Juan Pérez",
+      "email": "Email",
+      "emailPlaceholder": "tu@ejemplo.com",
+      "reason": "Motivo de contacto",
+      "reasonPlaceholder": "Proyecto, pregunta, feedback...",
+      "message": "Mensaje",
+      "messagePlaceholder": "Cuéntame un poco sobre lo que necesitas...",
+      "submit": "Enviar mensaje"
+    }
+  }
+}
